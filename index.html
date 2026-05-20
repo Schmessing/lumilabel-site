@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LumiLabel</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #F8F7FF;
+      color: #1C1130;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #7C3AED, #06B6D4);
+      padding: 40px 24px;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    header p {
+      color: rgba(255,255,255,0.8);
+      font-size: 15px;
+      margin-top: 6px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .updated {
+      font-size: 13px;
+      color: #6B5B95;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #3B0764;
+      margin-top: 36px;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #E5E0FF;
+    }
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1C1130;
+      margin-top: 20px;
+      margin-bottom: 6px;
+    }
+    p {
+      font-size: 15px;
+      color: #3B3456;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    li {
+      font-size: 15px;
+      color: #3B3456;
+      margin-bottom: 6px;
+    }
+    a { color: #7C3AED; }
+    .card {
+      background: #fff;
+      border: 1px solid #E5E0FF;
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 12px;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #B0A7C8;
+      padding: 24px;
+      border-top: 1px solid #E5E0FF;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌿 LumiLabel</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<main>
+  <p class="updated">Last updated: May 2026</p>
+
+  <h2>Overview</h2>
+  <p>
+    LumiLabel ("we," "our," or "the app") is a clean beauty ingredient scanner. We take your
+    privacy seriously. This policy explains what information LumiLabel collects, how it is used,
+    and your rights as a user.
+  </p>
+
+  <h2>Information We Collect</h2>
+
+  <h3>1. Camera and Photos</h3>
+  <p>
+    LumiLabel requests access to your camera and photo library solely to capture images of product
+    ingredient labels for analysis. Photos taken or selected within LumiLabel are transmitted to
+    our secure backend server for text extraction using AI image recognition. Photos are processed
+    in real time and are not stored, retained, or shared beyond the immediate analysis request.
+  </p>
+
+  <h3>2. Ingredient Scan Data</h3>
+  <p>
+    When you scan a product, the extracted ingredient text is analyzed locally on your device and
+    stored in your device's local storage (AsyncStorage). This data never leaves your device unless
+    you explicitly use a feature that requires it.
+  </p>
+
+  <h3>3. Saved Products &amp; Preferences</h3>
+  <p>
+    Your saved/liked/disliked products, skin profile (allergens and ingredient avoids), and scan
+    history are stored entirely on your device using local storage. This data is never transmitted
+    to our servers or any third party.
+  </p>
+
+  <h3>4. No Account Required</h3>
+  <p>
+    LumiLabel does not require you to create an account. We do not collect your name, email
+    address, or any personally identifiable information.
+  </p>
+
+  <h2>How We Use Your Information</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Camera/photos:</strong> Used only to read ingredient labels. Images are sent to
+      our secure proxy server, which forwards them to OpenAI's API for text extraction. Results
+      are returned to your device immediately. Images are not stored.</li>
+      <li><strong>Scan and preference data:</strong> Stored locally on your device to provide scan
+      history, saved products, and personalized alerts. Never transmitted to us.</li>
+    </ul>
+  </div>
+
+  <h2>Third-Party Services</h2>
+  <p>LumiLabel uses the following third-party service:</p>
+  <div class="card">
+    <h3>OpenAI</h3>
+    <p>
+      When you scan a product using your camera, the image is sent to OpenAI's API (via our secure
+      backend) for ingredient text extraction. OpenAI processes the image to extract text and
+      returns the result. OpenAI's privacy policy is available at
+      <a href="https://openai.com/privacy" target="_blank">openai.com/privacy</a>.
+    </p>
+    <p>We do not share any other data with OpenAI or any other third party.</p>
+  </div>
+
+  <h2>Data Storage &amp; Security</h2>
+  <p>
+    All personal preferences, scan history, and saved products are stored locally on your device
+    using Apple's standard local storage (AsyncStorage). This data is protected by your device's
+    built-in security (passcode, Face ID, Touch ID).
+  </p>
+  <p>
+    Image data sent for scanning is transmitted over HTTPS to our secure backend and is not logged
+    or retained after processing.
+  </p>
+
+  <h2>Children's Privacy</h2>
+  <p>
+    LumiLabel is not directed at children under 13. We do not knowingly collect personal
+    information from children under 13.
+  </p>
+
+  <h2>Your Rights</h2>
+  <p>
+    Since LumiLabel stores all personal data locally on your device, you can delete all app data
+    at any time by:
+  </p>
+  <ul>
+    <li>Using the "Clear all saved data" option in the app's Skin Profile settings</li>
+    <li>Deleting the LumiLabel app from your device</li>
+  </ul>
+
+  <h2>Changes to This Policy</h2>
+  <p>
+    We may update this privacy policy from time to time. Any changes will be reflected with an
+    updated "Last updated" date at the top of this page. Continued use of the app after changes
+    constitutes acceptance of the updated policy.
+  </p>
+
+  <h2>Contact Us</h2>
+  <p>
+    If you have any questions about this privacy policy or LumiLabel's privacy practices,
+    please contact us at:<br /><br />
+    <strong>Email:</strong> <a href="mailto:lumilabel.app@gmail.com">lumilabel.app@gmail.com</a>
+  </p>
+
+  <p style="margin-top: 32px; font-size: 13px; color: #B0A7C8;">
+    LumiLabel is for informational purposes only and is not intended as medical advice.
+  </p>
+</main>
+
+<footer>
+  © 2026 LumiLabel · <a href="mailto:lumilabel.app@gmail.com">lumilabel.app@gmail.com</a>
+</footer>
+
+</body>
+</html>
